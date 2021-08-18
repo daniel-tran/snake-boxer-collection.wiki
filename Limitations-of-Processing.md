@@ -1,5 +1,3 @@
-# Limitations of Processing
-
 Processing is great and all, except for these things:
 
 ## Images are expensive to use
