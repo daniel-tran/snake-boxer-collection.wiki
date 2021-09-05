@@ -9,6 +9,7 @@ At worst, this can cause the JVM to run out of memory and crash the sketch. Whil
 
 - Avoid having large arrays of PImage objects stored in memory.
 - For large, static images, consider using the standard drawing functions in Processing to manually draw the image on the screen.
+- Use the P2D renderer, although this can cause other side effects (e.g. noticeably longer initial load time on Android).
 
 ## Incompatible functions between Java and Android mode
 
