@@ -1,0 +1,71 @@
+Most of the graphical images and complex drawings used across the Snake Boxer games have been sourced from all kinds of places on the Internet:
+
+- http://www.hrwiki.org/wiki/Where%27s_an_Egg%3F#Locations
+  - Backgrounds with custom modifications for Snake Boxer 1, 2 and 6
+  - Congratulations image with modifications for completing 1P mode as Crab in Snake Boxer 6
+- https://www.spriters-resource.com/browser_games/trogdor/sheet/34402/
+  - Deli shop sprites for Snake Boxer 1
+  - Roast pig and arrow sprites for Snake Boxer 2
+- https://opengameart.org/content/lpc-snake
+  - Title screen image for Snake Boxer 2
+- https://www.spriters-resource.com/browser_games/trogdor/sheet/34401/
+  - Backgrounds with custom modifications for Snake Boxer 2 & 6
+- http://www.hrwiki.org/wiki/Where%27s_an_Egg%3F#Items
+  - Food and bomb sprites for Snake Boxer 2
+  - Cat and wrench sprites for Snake Boxer 4
+- https://area91.multiverseworks.com/mugen/stages/misc/hsr/hsr-main13
+  - Background with custom modifications for Snake Boxer 3
+- https://wiki.teamfortress.com/wiki/File:Backpack_Killing_Gloves_of_Boxing.png
+  - Title screen image for Snake Boxer 3
+- http://www.hrwiki.org/wiki/File:carol.PNG
+  - Title screen image for Snake Boxer 4
+- https://homestarrunner.com/toons/deleted1.html
+  - Airplane minigame sprites for Snake Boxer 4
+- http://www.hrwiki.org/wiki/File:Let%27s_Burninate_Phonics.png
+  - Trogdor minigame sprites for Snake Boxer 4
+- http://www.hrwiki.org/wiki/File:rabbitalgebra.png
+  - Rabbit sprite in "Rabbit Algebra" minigame for Snake Boxer 4
+- http://www.hrwiki.org/wiki/File:saladdaze.PNG
+  - "Salad Daze" minigame sprites for Snake Boxer 4
+- https://www.youtube.com/watch?v=wPfdaWDbA8w
+  - Score card minigame sprites for Snake Boxer 4
+- https://www.youtube.com/watch?v=At--9oLkzOo
+  - "Tangerine Dreams" minigame sprites for Snake Boxer 4
+- https://www.spriters-resource.com/wii/strongbadscoolgameforattractivepeople/sheet/77781/
+- https://www.spriters-resource.com/pc_computer/sbcg4ap/sheet/19848/
+  - Logo, Boxer Joe and Snake sprites for Snake Boxer 1-6
+  - Videlectrix logo and running man for Snake Boxer 4
+  - Background for Snake Boxer 5 & 6
+  - Title screen image for Snake Boxer 5
+  - Cobra Joe mugshot for Snake Boxer 6
+- http://www.hrwiki.org/wiki/File:Snakeboxer5.jpg
+  - Title screen image and Boxer Joe mugshot for Snake Boxer 6
+- https://www.serebii.net/card/fossil/051.shtml
+  - Crab mugshot for Snake Boxer 6
+- https://www.spriters-resource.com/playstation_3/crossedge/sheet/45764/
+  - Ice Breaker mugshot for Snake Boxer 6
+- https://www.youtube.com/watch?v=GdpRDUy-1nQ
+  - Snake mugshot for Snake Boxer 6
+- https://nl.pinterest.com/pin/462463455481826295/
+  - Snake Fist mugshot for Snake Boxer 6
+- https://www.steamgriddb.com/grid/76001
+  - Strong Bad mugshot for Snake Boxer 6
+- http://www.hrwiki.org/wiki/File:neweststrongmad.png
+  - Strong Mad mugshot for Snake Boxer 6
+- https://www.spriters-resource.com/nes/punchout/sheet/32930/
+- https://www.spriters-resource.com/nes/punchout/sheet/23136/
+  - Congratulations image with modifications for completing 1P mode as Boxer Joe in Snake Boxer 6
+- https://www.shutterstock.com/image-vector/fire-snake-illustration-on-black-design-119655088
+  - Congratulations image with modifications for completing 1P mode as Cobra Joe in Snake Boxer 6
+- https://www.youtube.com/watch?v=90X5NJleYJQ
+  - Congratulations image for completing 1P mode as Snake or Snake Fist in Snake Boxer 6
+- https://imgur.com/a/CtuAg
+  - Congratulations images with modifications for completing 1P mode as Ice Breaker in Snake Boxer 6
+- https://steamcommunity.com/sharedfiles/filedetails/?id=597402924
+  - Congratulations images with modifications for completing 1P mode as Strong Bad in Snake Boxer 6
+- https://twitter.com/drawabigfart/status/1417167806823636992/photo/1
+  - Congratulations image for completing 1P mode as Strong Mad in Snake Boxer 6
+- https://www.ssbwiki.com/Special_Flag#/media/File:SpecialFlag.png
+  - Location marker in Snake Boxer 6
+- https://pl.pinterest.com/pin/445082375645140728/
+  - World map for Snake Boxer 6
