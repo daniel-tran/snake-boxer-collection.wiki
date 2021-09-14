@@ -16,7 +16,7 @@ This is documented on [this Processing Forum post](https://forum.processing.org/
   - icon-72.png
   - icon-96.png
   - icon-144.png
-  - icon-196.png
+  - icon-192.png
 - Build the sketch for Android, which should now use the icon on your device.
 
 If redeploying, you might need to uninstall the sketch manually from your device to have the icon appear correctly.
